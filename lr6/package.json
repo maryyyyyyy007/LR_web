@@ -1,0 +1,15 @@
+{
+  "name": "shop-glasses",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Каталог магазина очков",
+  "main": "main.js",
+  "scripts": {
+    "start": "npx live-server"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}

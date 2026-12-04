@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Калькулятор</title>
+  <!-- указываем, что файл style.css содержит таблицу стилей (stylesheet) -->
+  <link rel="stylesheet" href="style1.css">
+  <!-- подключаем JavaScript калькулятора (внешний файл script.js) -->
+  <script type="text/javascript" src="script1.js"></script>
+</head>
+<body>
+  <!-- задание 8.12: скрытый чекбокс для смены темы (без JavaScript) -->
+  <input type="checkbox" id="theme_toggle" class="theme-toggle">
+
+  <main class="calculator">
+    <h1 class="title">Калькулятор</h1>
+
+    <!-- блок с экраном калькулятора, где будет выводиться результат вычислений -->
+    <div id="result" class="result">
+      0
+    </div>
+
+    <!-- блок с кнопками калькулятора -->
+    <div class="keypad">
+      <!-- горизонтальный ряд из четырех кнопок -->
+      <div class="row">
+        <button id="btn_op_clear" class="my-btn secondary">C</button>
+        <button id="btn_op_sign" class="my-btn secondary">+/-</button>
+        <button id="btn_op_percent" class="my-btn secondary">%</button>
+        <button id="btn_op_div" class="my-btn primary">/</button>
+      </div>
+      <div class="row">
+        <button id="btn_digit_7" class="my-btn">7</button>
+        <button id="btn_digit_8" class="my-btn">8</button>
+        <button id="btn_digit_9" class="my-btn">9</button>
+        <button id="btn_op_mult" class="my-btn primary">x</button>
+      </div>
+      <div class="row">
+        <button id="btn_digit_4" class="my-btn">4</button>
+        <button id="btn_digit_5" class="my-btn">5</button>
+        <button id="btn_digit_6" class="my-btn">6</button>
+        <button id="btn_op_minus" class="my-btn primary">-</button>
+      </div>
+      <div class="row">
+        <button id="btn_digit_1" class="my-btn">1</button>
+        <button id="btn_digit_2" class="my-btn">2</button>
+        <button id="btn_digit_3" class="my-btn">3</button>
+        <button id="btn_op_plus" class="my-btn primary">+</button>
+      </div>
+      <div class="row">
+        <button id="btn_digit_0" class="my-btn">0</button>
+        <button id="btn_digit_dot" class="my-btn">.</button>
+        <button id="btn_op_equal" class="my-btn primary execute">=</button>
+      </div>
+      <!-- ряды кнопок с функциями из заданий ЛР 2 -->
+      <div class="row">
+        <button id="btn_op_backspace" class="my-btn secondary">←</button>
+        <button id="btn_op_sqrt" class="my-btn func">√</button>
+        <button id="btn_op_square" class="my-btn func">x²</button>
+        <button id="btn_op_fact" class="my-btn func">x!</button>
+      </div>
+      <div class="row">
+        <button id="btn_op_triple0" class="my-btn">000</button>
+        <button id="btn_op_pow" class="my-btn func">xʸ</button>
+        <button id="btn_theme_bg" class="my-btn secondary">Фон</button>
+        <button id="btn_theme_screen" class="my-btn secondary">Экран</button>
+      </div>
+    </div>
+
+    <!-- вспомогательные элементы -->
+    <div class="extra">
+      <!-- задание 8.16: кнопка-ссылка на GitHub -->
+      <a class="github-link" href="https://github.com/" target="_blank">GitHub</a>
+
+      <!-- задание 8.17: поле с выпадающим списком -->
+      <select class="dropdown" name="grade">
+        <option value="">Оценка за ЛР</option>
+        <option value="5">отлично</option>
+        <option value="4">хорошо</option>
+        <option value="3">удовлетворительно</option>
+      </select>
+
+      <!-- задание 8.18: сворачивающиеся и разворачивающиеся подробности -->
+      <details class="author">
+        <summary>Автор</summary>
+        <p>ФИО: Янбухтина Мария Олеговна</p>
+        <p>Группа: ИБМ3-54Б</p>
+      </details>
+    </div>
+
+    <!-- задание 8.19: цель ЛР с подсветкой слов тегом <mark> -->
+    <p class="goal">Цель ЛР: <mark>знакомство</mark> с инструментами построения
+      пользовательских интерфейсов web-сайтов: <mark>HTML</mark>, <mark>CSS</mark>,
+      <mark>JavaScript</mark>.</p>
+
+    <!-- задание 8.9: надпись внизу -->
+    <p class="sign">ЛР выполнена: Янбухтина Мария Олеговна</p>
+  </main>
+
+  <!-- задание 8.12: кнопка смены темы (смена цвета фона) -->
+  <label for="theme_toggle" class="theme-btn"></label>
+</body>
+</html>
