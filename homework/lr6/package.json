@@ -1,0 +1,21 @@
+{
+  "name": "shop-glasses",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Каталог магазина очков",
+  "main": "main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
