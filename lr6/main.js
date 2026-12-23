@@ -36,3 +36,5 @@ navigate('main');
 document.getElementById('add-btn').addEventListener('click', () => {
     navigate('edit'); // Без ID = добавление
 });
+import { euclid, isEqualObj, sumOfSquares, checkAllInStock } from './modules/opticsLogic.js';
+
